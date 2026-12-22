@@ -12,11 +12,14 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div id="intro" class="intro"></div>
+  <div id="intro" class="intro" title="Cliquer pour passer">
+    <span id="intro-word"></span>
+    <span class="skip-hint">CLICK ANYWHERE TO SKIP ✕</span>
+  </div>
 
   <header class="navbar">
     <a href="#home" class="brand">
-      <img src="images/logo.png" alt="Stormy Logo" height="34" />
+      <img src="images/logo.png" alt="Stormy Logo" height="36" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/logo.png.jpg';}" />
       <span>STORMY</span>
     </a>
     <button id="menu-toggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
@@ -46,9 +49,9 @@
       <div class="container">
         <h2>VISUAL ARCHIVE</h2>
         <div class="gallery">
-          <img src="images/pic1.jpg" alt="Stormy live" loading="lazy" />
-          <img src="images/pic2.jpg" alt="Stormy studio" loading="lazy" />
-          <img src="images/pic3.jpg" alt="Stormy stage" loading="lazy" />
+          <img src="images/pic1.jpg" alt="Stormy live" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/pic1.jpg.jpg';}" />
+          <img src="images/pic2.jpg" alt="Stormy studio" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/pic2.jpg.jpg';}" />
+          <img src="images/pic3.jpg" alt="Stormy stage" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/pic3.jpg.jpg';}" />
         </div>
       </div>
 
