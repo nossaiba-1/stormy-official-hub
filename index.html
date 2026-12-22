@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STORMY — Official Hub</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cloudflare.com" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="intro" class="intro" title="Cliquer pour passer">
+    <span id="intro-word"></span>
+    <span class="skip-hint">CLICK ANYWHERE TO SKIP ✕</span>
+  </div>
+
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <img src="images/logo.png" alt="Stormy Logo" height="36" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/logo.png.jpg';}" />
+      <span>STORMY</span>
+    </a>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav-links" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#music">Music</a>
+      <a href="#store">Mini Stormy Store</a>
+      <a href="#events">Events &amp; Tickets</a>
+      <a href="#brands">Brands</a>
+      <a href="#community">Community</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="tab">
+      <div class="hero">
+        <p class="hero-tag">MOROCCAN RAP • OFFICIAL HUB</p>
+        <h1>STORMY</h1>
+        <div class="actions">
+          <a href="#music" class="btn">Play the music</a>
+          <a href="#community" class="btn outline">Follow Stormy</a>
+        </div>
+      </div>
+
+      <div class="marquee"><div id="marquee"></div></div>
+
+      <div class="container">
+        <h2>VISUAL ARCHIVE</h2>
+        <div class="gallery">
+          <img src="images/pic1.jpg" alt="Stormy live" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/pic1.jpg.jpg';}" />
+          <img src="images/pic2.jpg" alt="Stormy studio" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/pic2.jpg.jpg';}" />
+          <img src="images/pic3.jpg" alt="Stormy stage" loading="lazy" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='images/pic3.jpg.jpg';}" />
+        </div>
+      </div>
+
+      <div class="container">
+        <h2>OFFICIAL PLATFORMS &amp; COMMUNITY</h2>
+        <div class="socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram Community <span class="badge">JOIN</span></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a>
+          <a href="https://deezer.com" target="_blank" rel="noopener noreferrer">Deezer</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="music" class="tab" hidden>
+      <div class="container">
+        <h2>DISCOGRAPHY &amp; LYRICS SEARCH</h2>
+        <input type="search" id="search" placeholder="Search by track name or any lyric phrase..." autocomplete="off" />
+        <p id="count">Loading tracks...</p>
+        <ul id="tracks" class="tracks"></ul>
+      </div>
+    </section>
+
+    <section id="store" class="tab container soon" hidden>
+      <h2>MINI STORMY STORE</h2>
+      <p>coming soon...</p>
+    </section>
+
+    <section id="events" class="tab container soon" hidden>
+      <h2>EVENTS &amp; OFFICIAL TICKETS</h2>
+      <p>coming soon...</p>
+    </section>
+
+    <section id="brands" class="tab container soon" hidden>
+      <h2>BRANDS &amp; COLLABORATIONS</h2>
+      <p>coming soon...</p>
+    </section>
+
+    <section id="community" class="tab container" hidden>
+      <h2>PLATFORMS &amp; COMMUNITY</h2>
+      <div class="socials">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram Broadcast <span class="badge">JOIN</span></a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a>
+        <a href="https://deezer.com" target="_blank" rel="noopener noreferrer">Deezer</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Concept Prototype créé pour Stormy — Tous droits réservés à l'artiste.</p>
+    <p class="author">by NOSSAIBA.KR</p>
+  </footer>
+</body>
+</html>
